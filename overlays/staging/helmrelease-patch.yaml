@@ -7,5 +7,3 @@ spec:
     replicaCount: 2
     image:
       tag: "0.1.0"
-    env:
-      APP_ENV: staging
