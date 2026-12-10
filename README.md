@@ -18,7 +18,7 @@ overlays/production/     pinned chart tag + image tag, protected by CODEOWNERS
 | Image, replicas, resources | This repo | `overlays/<env>/helmrelease-patch.yaml` |
 | `APP_ENV` | The platform, from the cluster's `env` | ConfigMap `dashr-nova-platform-values` |
 | Chart version | This repo | GitRepository `ref` in `overlays/<env>/kustomization.yaml` |
-| Database Secret, Temporal address, OPA URL, hostname | The platform | ConfigMap `dashr-nova-platform-values`, read via `valuesFrom` |
+| Database Secret, Temporal address, hostname | The platform | ConfigMap `dashr-nova-platform-values`, read via `valuesFrom` |
 | Credentials | The platform | OpenBao, synced to Secret `dashr-nova-db` by ESO |
 
 This repo never contains endpoints or credentials. If you must override a
