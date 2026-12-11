@@ -10,8 +10,6 @@ spec:
     image:
       tag: "0.1.0"
       # digest: "sha256:..."   # optional: pin the exact build
-    env:
-      APP_ENV: production
     resources:
       requests:
         cpu: 250m
